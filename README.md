@@ -1,6 +1,6 @@
 # Cześć, jestem Adrian
 
-Piszę aplikacje w Pythonie i oprogramowanie wbudowane w C i C++. Na stażu w PIT-RADWAR rozwijam aplikacje diagnostyczne i logikę na układach FPGA. Ukończyłem studia magisterskie z systemów wbudowanych na Politechnice Warszawskiej.
+Piszę aplikacje w Pythonie i oprogramowanie wbudowane w C i C++. Na stażu w PIT-RADWAR rozwijałem aplikacje diagnostyczne i logikę na układach FPGA. Ukończyłem studia magisterskie z systemów wbudowanych na Politechnice Warszawskiej.
 
 ### Najważniejsze projekty
 
